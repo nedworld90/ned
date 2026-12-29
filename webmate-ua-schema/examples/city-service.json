@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webmate.ua/lviv/rozrobka-saytiv",
+      "url": "https://webmate.ua/lviv/rozrobka-saytiv",
+      "name": "Розробка сайтів Львів — створення сайту під ключ | WebMate",
+      "isPartOf": {
+        "@id": "https://webmate.ua/#website"
+      },
+      "datePublished": "2026-09-03T11:25:32+00:00",
+      "description": "Розробка та створення сайтів у Львові під ключ: лендинги, корпоративні сайти, інтернет-магазини. Дизайн, SEO-підготовка, підтримка. Ціни і терміни.",
+      "breadcrumb": {
+        "@id": "https://webmate.ua/lviv/rozrobka-saytiv#breadcrumb"
+      },
+      "inLanguage": "uk",
+      "potentialAction": [
+        {
+          "@type": "ReadAction",
+          "target": [
+            "https://webmate.ua/lviv/rozrobka-saytiv"
+          ]
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://webmate.ua/lviv/rozrobka-saytiv#service"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webmate.ua/lviv/rozrobka-saytiv#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Головна",
+          "item": "https://webmate.ua/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Львів",
+          "item": "https://webmate.ua/lviv"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Розробка та створення сайтів у Львові"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webmate.ua/#website",
+      "url": "https://webmate.ua/",
+      "name": "WebMate",
+      "publisher": {
+        "@id": "https://webmate.ua/#organization"
+      },
+      "inLanguage": "uk"
+    },
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://webmate.ua/#organization",
+      "name": "WebMate",
+      "url": "https://webmate.ua/",
+      "logo": {
+        "@type": "ImageObject",
+        "inLanguage": "uk",
+        "@id": "https://webmate.ua/#/schema/logo/image/",
+        "url": "https://webmate.ua/wp-content/uploads/2025/04/logo.svg",
+        "contentUrl": "https://webmate.ua/wp-content/uploads/2025/04/logo.svg",
+        "width": 103,
+        "height": 73,
+        "caption": "WebMate"
+      },
+      "image": {
+        "@id": "https://webmate.ua/#/schema/logo/image/"
+      },
+      "sameAs": [
+        "https://www.facebook.com/webmate.ua/",
+        "https://www.youtube.com/channel/UC4YCaZpdyH4Ki7xwbFxSTEw"
+      ],
+      "telephone": "+380443792652",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "вул. Є. Сверстюка, 6А, секція А, 2 пов., офіс А7",
+        "addressLocality": "Київ",
+        "addressCountry": "UA",
+        "postalCode": "02002"
+      },
+      "email": "info@webmate.ua",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+380505469989",
+        "email": "info@webmate.ua",
+        "availableLanguage": [
+          "uk",
+          "ru"
+        ]
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Україна"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://webmate.ua/#/schema/person/229418fbc7affd11f6b8b082f5c2febf",
+        "name": "Ярослав Яковенко",
+        "url": "https://webmate.ua/yaroslav-yakovenko"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webmate.ua/lviv/rozrobka-saytiv#service",
+      "name": "Розробка та створення сайтів у Львові",
+      "url": "https://webmate.ua/lviv/rozrobka-saytiv",
+      "provider": {
+        "@id": "https://webmate.ua/#organization"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Львів"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://webmate.ua/lviv/rozrobka-saytiv"
+      },
+      "description": "Розробка та створення сайтів у Львові під ключ: лендинги, корпоративні сайти, інтернет-магазини. Дизайн, SEO-підготовка, підтримка. Ціни і терміни."
+    }
+  ]
+}
